@@ -1,6 +1,6 @@
 {
   "package": "vn.cloud247.carplay-rebuild.m1",
-  "version": "1.0.4.3",
-  "build": 263,
-  "notes": "OFFB 1.0.4.3+offb1: Ultra/Panorama, biển báo/phân làn, bàn phím mở rộng, Neon theo bìa nhạc, tùy chọn Mazda và thay đổi khôi phục scene/video. Giữ license OFFB và trial 15 ngày. Chủ máy đã xác nhận cài thử trên iPhone thành công; kho giữ các bản trước."
+  "version": "1.0.4.4",
+  "build": 264,
+  "notes": "OFFB 1.0.4.4+offb1: Dock, Ultra ghim app, chống chói 3 khung giờ và tùy chỉnh cỡ ứng dụng. Máy chủ cấp mã vĩnh viễn mới 12 ký tự chữ/số, giữ mã cũ và trial 15 ngày. Cần cài thử; kho giữ bản 1.0.4.3 đã được chủ máy thử thành công."
 }

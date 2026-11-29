@@ -1,56 +1,5 @@
 Package: vn.cloud247.carplay-rebuild.m1
 Name: OFFB-Carplay
-Version: 1.0.3.10+offb4
-Architecture: iphoneos-arm64e
-Description: Đa nhiệm chia màn hình CarPlay, Phone UI mượt, HUD tốc độ 1.3 và âm thanh thông minh trên xe.
-Maintainer: Cloud247
-Author: Cloud247
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), uikittools (>= 2.1.1)
-Conflicts: com.cardashlite.tweak, com.pavunato.carsurf, com.leftyfl1p.carbridge13, com.leftyfl1p.carbridge, com.duodash.tweak, com.omnicar.core, com.omnicar.splitscreen
-Priority: optional
-Filename: debs/OFFB-CarPlay_1.0.3.10+offb4_Trial15_RootHide_TEST.deb
-Size: 3630780
-MD5sum: 70f6603291038ff9508b788204cade47
-SHA256: 30a4936ef83b85188c88d28be2f3f0e4eb99c9ef437d14cb72357631f5b439a3
-SHA512: 768b8280876729dbd450073899ef47f3231abe74f0fb5fa25a0be3b7141439aba6df9a6ed274a6144e405529dd45da5d5b7c9c6867658117841fcaf4c52bfeaa
-
-Package: vn.cloud247.carplay-rebuild.m1
-Name: OFFB-Carplay
-Version: 1.0.4.1+offb1
-Architecture: iphoneos-arm64e
-Description: Đa nhiệm chia màn hình CarPlay, Phone UI mượt, HUD tốc độ 1.3 và âm thanh thông minh trên xe.
-Maintainer: Cloud247
-Author: Cloud247
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000) | ellekit, firmware (>= 15.0), uikittools (>= 2.1.1)
-Conflicts: com.cardashlite.tweak, com.pavunato.carsurf, com.leftyfl1p.carbridge13, com.leftyfl1p.carbridge, com.duodash.tweak, com.sensetechlab.duodash, com.sensetechlab.duodash.rescuer, com.omnicar.core, com.omnicar.splitscreen
-Priority: optional
-Filename: debs/OFFB-CarPlay_1.0.4.1+offb1_Trial15_RootHide_TEST.deb
-Size: 4304324
-MD5sum: d7c80962ebdd133d3a6ab313ee4328e7
-SHA256: ac9a3b076e8c7216de2566abf933b156829ddca807930834dfd8bfa13045fffe
-SHA512: ac1c63765da14ca4fa96d98558a0c3cfdcbb994e109641c13f7911ef4e1fe1d3f7a1ebaf0954db62ad2e938675658b6bcd3af675103c93797f208e094813be08
-
-Package: vn.cloud247.carplay-rebuild.m1
-Name: OFFB-Carplay
-Version: 1.0.4.2+offb1
-Architecture: iphoneos-arm64e
-Description: Đa nhiệm chia màn hình CarPlay, Phone UI mượt, HUD tốc độ 1.3 và âm thanh thông minh trên xe.
-Maintainer: Cloud247
-Author: Cloud247
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000) | ellekit, firmware (>= 15.0), uikittools (>= 2.1.1)
-Conflicts: com.cardashlite.tweak, com.pavunato.carsurf, com.leftyfl1p.carbridge13, com.leftyfl1p.carbridge, com.duodash.tweak, com.sensetechlab.duodash, com.sensetechlab.duodash.rescuer, com.omnicar.core, com.omnicar.splitscreen
-Priority: optional
-Filename: debs/OFFB-CarPlay_1.0.4.2+offb1_Trial15_RootHide_TEST.deb
-Size: 4346588
-MD5sum: 0bb90619d8662da59a220e21e7a931f1
-SHA256: 4812ae56c0b655e1d596647fbf87e55f2efa1d58522991bae32c9e1ba7d7fe1b
-SHA512: 564f4c0d5938cfe53458625dea5a2a2384eacfe9d5d4ea325af898bbb3286cbd43d58433f77540c78a874d3850511211547686e3d50b54f302955354b12c5716
-
-Package: vn.cloud247.carplay-rebuild.m1
-Name: OFFB-Carplay
 Version: 1.0.4.3+offb1
 Architecture: iphoneos-arm64e
 Description: Đa nhiệm chia màn hình CarPlay, Phone UI mượt, HUD tốc độ 1.3 và âm thanh thông minh trên xe.
@@ -65,4 +14,21 @@ Size: 4594532
 MD5sum: 7c579e722db8c29c157c15aa58455f9c
 SHA256: fa2a1ccec1427a082e11c7064aaf45dcbf916062a906624646a3645a05fbc514
 SHA512: 4ef8b348d502f0b2d34b364e3beea9381326af6c1553c61d8524dd9fe67d045e5b6ad2cbda268e176c79920db61ffe2716a9750f35fe55903ad9272ea018bc22
+
+Package: vn.cloud247.carplay-rebuild.m1
+Name: OFFB-Carplay
+Version: 1.0.4.4+offb1
+Architecture: iphoneos-arm64e
+Description: Đa nhiệm chia màn hình CarPlay, Phone UI mượt, HUD tốc độ 1.3 và âm thanh thông minh trên xe.
+Maintainer: Cloud247
+Author: Cloud247
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, firmware (>= 15.0), uikittools (>= 2.1.1)
+Conflicts: com.cardashlite.tweak, com.pavunato.carsurf, com.leftyfl1p.carbridge13, com.leftyfl1p.carbridge, com.duodash.tweak, com.sensetechlab.duodash, com.sensetechlab.duodash.rescuer, com.omnicar.core, com.omnicar.splitscreen
+Priority: optional
+Filename: debs/OFFB-CarPlay_1.0.4.4+offb1_Trial15_RootHide_TEST.deb
+Size: 4995256
+MD5sum: dc42365d069be5840272e36ceef1b72a
+SHA256: 941522acf8accafd5b493f723f413e588f8c6b5854b589cd79b6cdda64c288b3
+SHA512: 7684b3ae7de8f78e77d585c4cd03a1c87871ec41aa1060f5582b0f341e01e2f1d4a18fddb34fbf663ff056cac4164414c6b49ecd6d776cd334fb86742f51840f
 
