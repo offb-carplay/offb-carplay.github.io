@@ -1,6 +1,6 @@
 {
   "package": "vn.cloud247.carplay-rebuild.m1",
-  "version": "1.0.4.2",
-  "build": 262,
-  "notes": "OFFB 1.0.4.2+offb1: Mát 30 Hz, thu nhỏ HUD, khôi phục module và thay đổi xử lý video/scene. Giữ license OFFB và trial 15 ngày. Bản mới cần cài thử; kho vẫn giữ 1.0.4.1 và offb4."
+  "version": "1.0.4.3",
+  "build": 263,
+  "notes": "OFFB 1.0.4.3+offb1: Ultra/Panorama, biển báo/phân làn, bàn phím mở rộng, Neon theo bìa nhạc, tùy chọn Mazda và thay đổi khôi phục scene/video. Giữ license OFFB và trial 15 ngày. Chủ máy đã xác nhận cài thử trên iPhone thành công; kho giữ các bản trước."
 }
