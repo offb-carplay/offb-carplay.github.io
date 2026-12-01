@@ -1,14 +1,16 @@
-# OFFB-Carplay — 1.0.4.4 và 1.0.4.3
+# OFFB-Carplay — 1.0.4.4 và 1.0.3.10
 
-| Phiên bản | Trạng thái | Tải |
+Kho chỉ giữ hai phiên bản:
+
+| Phiên bản | Ghi chú | Tải |
 |---|---|---|
-| 1.0.4.4+offb1 | Đã kiểm tra đóng gói, chưa cài thử trên iPhone | [DEB](debs/OFFB-CarPlay_1.0.4.4+offb1_Trial15_RootHide_TEST.deb) |
-| 1.0.4.3+offb1 | Chủ máy đã báo cài thử thành công | [DEB](debs/OFFB-CarPlay_1.0.4.3+offb1_Trial15_RootHide_TEST.deb) |
+| 1.0.4.4+offb1 | Bản mới; đã kiểm tra đóng gói, cần thử trên iPhone | [DEB](debs/OFFB-CarPlay_1.0.4.4+offb1_Trial15_RootHide_TEST.deb) |
+| 1.0.3.10+offb4 | Bản dự phòng theo lựa chọn của chủ kho | [DEB](debs/OFFB-CarPlay_1.0.3.10+offb4_Trial15_RootHide_TEST.deb) |
 
-Cùng package ID, cài thay thế nhau. APT thường ưu tiên bản mới nhất. Chỉ giữ hai DEB trên trong debs/ và đồng bộ toàn bộ chỉ mục cùng release-policy.json.
+Hai bản cùng package ID, cài thay thế nhau. APT thường đề xuất bản mới nhất. Dùng chọn phiên bản hoặc tải DEB để cài bản trước.
 
-Bản mới có Dock/Ultra/ghim app/chống chói ba khung giờ và tùy chỉnh cỡ ứng dụng. Nhận định từ phân tích tĩnh, chưa xác minh mọi tính năng trên mọi iOS/xe.
+Máy chưa có license xin trial 15 ngày khi xác thực online lần đầu. Cài lại cùng khóa không cộng ngày. Máy chủ cấp mã vĩnh viễn 12 ký tự chữ/số; giữ mã đã cấp và license hiện có.
 
-Tên/icon OFFB, hỗ trợ 0945070632. Máy chủ cấp mã vĩnh viễn mới 12 ký tự gồm chữ và số; mã cũ vẫn dùng được. Máy mới chưa có license tự xin trial 15 ngày khi xác thực trực tuyến; cài lại cùng khóa không cộng ngày. Giữ license đã có.
+Bộ nguồn ngày 01/12/2026 bổ sung profile SDK 17/18/26. Hai DEB không đổi; không tuyên bố đã tích hợp hoặc kiểm chứng runtime iOS 26. Profile SDK không tự cung cấp jailbreak hay hook CarPlay tương thích.
 
-latest.json: 1.0.4.4/build 264. Workflow Publish OFFB APT repository chạy thủ công. Cài thử trước khi xuất bản bản mới. Không đưa source server hoặc bí mật vào repo công khai.
+Không đưa source máy chủ, secrets hoặc toàn bộ bộ nguồn tổng hợp lên repo công khai. Chỉ upload nội dung github-public. Xóa các DEB khác trong debs/ trên GitHub rồi cập nhật toàn bộ chỉ mục và policy cùng lúc.

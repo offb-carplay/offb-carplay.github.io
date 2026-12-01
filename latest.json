@@ -2,5 +2,5 @@
   "package": "vn.cloud247.carplay-rebuild.m1",
   "version": "1.0.4.4",
   "build": 264,
-  "notes": "OFFB 1.0.4.4+offb1: Dock, Ultra ghim app, chống chói 3 khung giờ và tùy chỉnh cỡ ứng dụng. Máy chủ cấp mã vĩnh viễn mới 12 ký tự chữ/số, giữ mã cũ và trial 15 ngày. Cần cài thử; kho giữ bản 1.0.4.3 đã được chủ máy thử thành công."
+  "notes": "OFFB 1.0.4.4+offb1; bản dự phòng 1.0.3.10+offb4. Bộ nguồn bổ sung profile SDK 17/18/26; DEB không đổi. Profile build không xác nhận tương thích runtime iOS 26. Giữ trial 15 ngày và license hiện có."
 }
