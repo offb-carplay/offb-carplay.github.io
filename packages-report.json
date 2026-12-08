@@ -1,18 +1,18 @@
 [
   {
     "Package": "vn.cloud247.carplay-rebuild.m1",
-    "Version": "1.0.3.10+offb4",
+    "Version": "1.0.4.3+offb1",
     "Architecture": "iphoneos-arm64e",
-    "Filename": "debs/OFFB-CarPlay_1.0.3.10+offb4_Trial15_RootHide_TEST.deb",
-    "Size": "3630780",
-    "SHA256": "30a4936ef83b85188c88d28be2f3f0e4eb99c9ef437d14cb72357631f5b439a3"
+    "Filename": "debs/OFFB-CarPlay_1.0.4.3+offb1_Trial15_RootHide_TEST.deb",
+    "Size": "4594532",
+    "SHA256": "fa2a1ccec1427a082e11c7064aaf45dcbf916062a906624646a3645a05fbc514"
   },
   {
-    "Package": "vn.cloud247.carplay-rebuild.m1",
-    "Version": "1.0.4.4+offb1",
+    "Package": "offbcarplay",
+    "Version": "1.1+offb1",
     "Architecture": "iphoneos-arm64e",
-    "Filename": "debs/OFFB-CarPlay_1.0.4.4+offb1_Trial15_RootHide_TEST.deb",
-    "Size": "4995256",
-    "SHA256": "941522acf8accafd5b493f723f413e588f8c6b5854b589cd79b6cdda64c288b3"
+    "Filename": "debs/OFFB-CarPlay_1.1+offb1_Trial15_RootHide_TEST.deb",
+    "Size": "4997048",
+    "SHA256": "7236238bc5d3cae493e0c6d31cc1978136f64438f99d3317f99ab1b34639038e"
   }
 ]

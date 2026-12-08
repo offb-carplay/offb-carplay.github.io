@@ -2,19 +2,19 @@ Origin: OFFB CarPlay
 Label: OFFB CarPlay — Experimental
 Suite: stable
 Codename: offb
-Date: Mon, 30 Nov 2026 23:50:53 GMT
+Date: Tue, 08 Dec 2026 14:20:47 GMT
 Architectures: iphoneos-arm64e
 Components: main
 Description: OFFB CarPlay experimental package repository
 MD5Sum:
- 240e448001683ec06af9fe8e9be16292             1860 Packages
- 054fe6814a4d83459c4b551a40631ab6              844 Packages.gz
- 34a18ada47c5a178966e1e19d85b9e3d             1023 Packages.bz2
+ 6fa77055bfd9f407368cb1de87eed8e9             2085 Packages
+ 8177674fd598644ab4d2d491d30ef3f7              930 Packages.gz
+ 325e55bab066e116816a92119d2650e1             1107 Packages.bz2
 SHA256:
- 3316a65a8b6d1cc3d86f5c3611ab9ec4498435f2cf081c76a8eb4ef86aed88b1             1860 Packages
- cd6ee99ab77aef85f9862a9c8711586bd2013cdd269fbe066c6f49658e639b9a              844 Packages.gz
- 2e8f9b039eb1787dad3cae4afaca8af020e6d42375622555610d5ee695302b6d             1023 Packages.bz2
+ afd2c0218257cdb50360b1c7d6dfb1ecabbe0d0e6a7832c7661e9071ec7c8686             2085 Packages
+ 262c06c1bbcb824469fb1ac101789bcd329ca3b6b1d539cf99d3847d1c6f7664              930 Packages.gz
+ 4640876c36dd89d68ebe4bf5b9680fde62fb73461b721f2d35ee74d5e6b46c89             1107 Packages.bz2
 SHA512:
- e5696fbc5cc6ecc2dde023445ce7d7d6022ae08dde9b7a453df4b6269ccd6a60846d05e312ed2c8dedc9e26e99559a881333fc962b5424b301ecc4d3062a29b4             1860 Packages
- 0543a1c6d53863b353b77bec80b85cc5952941ffab1c60d34a1eb9533a84bd28ff230d1112b37650ff5b7beecd0feb91eb06d343bce9fcbaf32644a62afad3b7              844 Packages.gz
- 9784c1e477d82b57f0bacb3493935858a808b77538c276c38504546c40be91f8962ce227d5264a9ade3a3145ec9469dd6e80f5fd74bdd0c889a6082e017bd59d             1023 Packages.bz2
+ 01a552e02339f740e84515b0d01531fa96bdb6e6bddfbba6ebc768c981ad366e0bf6fe469653018ef1c82aa0662b1c74683cf35d80484e5a0936cf5a419c82ea             2085 Packages
+ 2cbd6ed2fcaa6846fdb4f3b0a0e2c409e2855e36ecdcf5628713d85b40fac0a2a08bab18703fc2b9776daace8afbe0a67132e45a15133c876977ee07d603859b              930 Packages.gz
+ dee2b839658d1d2bbcd8a4f7ac345a1827fc5ea173a223343489fd2759bc86f69ff7309c7854d58c565925b213ce7106cbfeebfb77be6527d67e50eb2f341362             1107 Packages.bz2

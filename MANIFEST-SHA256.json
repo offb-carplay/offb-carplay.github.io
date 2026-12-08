@@ -1,62 +1,17 @@
 {
-  ".github/workflows/pages.yml": {
-    "sha256": "6fcf1cfea64f1c8ed70bd6ad0f22b0fe0e0fcf5f28b4e64885b29d0a4708f57c",
-    "bytes": 1282
-  },
-  ".nojekyll": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "CydiaIcon.png": {
-    "sha256": "cc62122cf184bed560c243828a68dc418b4747ae55041b65ab64f8101434badd",
-    "bytes": 59891
-  },
-  "debs/OFFB-CarPlay_1.0.3.10+offb4_Trial15_RootHide_TEST.deb": {
-    "sha256": "30a4936ef83b85188c88d28be2f3f0e4eb99c9ef437d14cb72357631f5b439a3",
-    "bytes": 3630780
-  },
-  "debs/OFFB-CarPlay_1.0.4.4+offb1_Trial15_RootHide_TEST.deb": {
-    "sha256": "941522acf8accafd5b493f723f413e588f8c6b5854b589cd79b6cdda64c288b3",
-    "bytes": 4995256
-  },
-  "index.html": {
-    "sha256": "007d403cb99025c205188dbe85d1648a4e89db3a4290198c65f37e7dcd7e586a",
-    "bytes": 3665
-  },
-  "latest.json": {
-    "sha256": "8cf83c40c5ce6c9d326b4e4f02cf112525ae9003f5496fda3567e1cf012ed200",
-    "bytes": 337
-  },
-  "Packages": {
-    "sha256": "3316a65a8b6d1cc3d86f5c3611ab9ec4498435f2cf081c76a8eb4ef86aed88b1",
-    "bytes": 1860
-  },
-  "packages-report.json": {
-    "sha256": "14b4e61ad5ecad58aa19ee6b8ca1134453808c926c6e06da1890d40117914644",
-    "bytes": 643
-  },
-  "Packages.bz2": {
-    "sha256": "2e8f9b039eb1787dad3cae4afaca8af020e6d42375622555610d5ee695302b6d",
-    "bytes": 1023
-  },
-  "Packages.gz": {
-    "sha256": "cd6ee99ab77aef85f9862a9c8711586bd2013cdd269fbe066c6f49658e639b9a",
-    "bytes": 844
-  },
-  "README.md": {
-    "sha256": "bed1a9c782e5832b8c660f35a392d0e43bdc4a3831731a430b648118f7e40b75",
-    "bytes": 1326
-  },
-  "Release": {
-    "sha256": "a6232429d1ae71670f407f91b7923d28a6ee340f25f4a1108ee778dde2cc0474",
-    "bytes": 1198
-  },
-  "release-policy.json": {
-    "sha256": "016103014bbfc1655cbded97e3e105ae35c10a3fc9deb3a7247b7ab9ca561339",
-    "bytes": 305
-  },
-  "scripts/build_repo.py": {
-    "sha256": "e73886c6a628a71b968a62d5485452a87a62d3ad92e3be49861bc331e848eb14",
-    "bytes": 6377
-  }
+  ".github/workflows/pages.yml": "6fcf1cfea64f1c8ed70bd6ad0f22b0fe0e0fcf5f28b4e64885b29d0a4708f57c",
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "CydiaIcon.png": "cc62122cf184bed560c243828a68dc418b4747ae55041b65ab64f8101434badd",
+  "debs/OFFB-CarPlay_1.0.4.3+offb1_Trial15_RootHide_TEST.deb": "fa2a1ccec1427a082e11c7064aaf45dcbf916062a906624646a3645a05fbc514",
+  "debs/OFFB-CarPlay_1.1+offb1_Trial15_RootHide_TEST.deb": "7236238bc5d3cae493e0c6d31cc1978136f64438f99d3317f99ab1b34639038e",
+  "index.html": "b045aeca6764ee65f7388f94045792bc636f345841fff7f7cf775285c4be8791",
+  "latest.json": "9ef716e232e18542eef35132d54240b2d923245ada78a8e7b618341781125e4b",
+  "Packages": "afd2c0218257cdb50360b1c7d6dfb1ecabbe0d0e6a7832c7661e9071ec7c8686",
+  "packages-report.json": "89af385f3ac86073f55d1fe48e8c204b68df23e2fcb95e55ddf31f04368addf6",
+  "Packages.bz2": "4640876c36dd89d68ebe4bf5b9680fde62fb73461b721f2d35ee74d5e6b46c89",
+  "Packages.gz": "262c06c1bbcb824469fb1ac101789bcd329ca3b6b1d539cf99d3847d1c6f7664",
+  "README.md": "78068e03ac52d90efe2c77158896262fb8e7d3efd3f4aeb35a2d60f9ddc19053",
+  "Release": "ab7211438f3ac5f0c817aa108c4972d6b619bf0dc21ec1ea168d48b7920b0b73",
+  "release-policy.json": "b439380eab2845c310834e1025e44ed4ea731ed9dcb786cc02dd122d93b3fe29",
+  "scripts/build_repo.py": "a32a0ada5f5cf7a488a94da9a633c1ace314eb1b8529f0ea2598ad36e7acf0f7"
 }

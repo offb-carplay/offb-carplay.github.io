@@ -1,6 +1,6 @@
 {
-  "package": "vn.cloud247.carplay-rebuild.m1",
-  "version": "1.0.4.4",
-  "build": 264,
-  "notes": "OFFB 1.0.4.4+offb1; bản dự phòng 1.0.3.10+offb4. Bộ nguồn bổ sung profile SDK 17/18/26; DEB không đổi. Profile build không xác nhận tương thích runtime iOS 26. Giữ trial 15 ngày và license hiện có."
+  "package": "offbcarplay",
+  "version": "1.1",
+  "build": 273,
+  "notes": "OFFBCarPlay 1.1+offb1: Ultra/HUD mới của bản 1.1, logo và hỗ trợ OFFB, chẩn đoán qua Zalo 0945070632; giữ luồng license OFFB và trial 15 ngày. DEB mới cần thử trên máy; bản dự phòng 1.0.4.3+offb1 giữ nguyên."
 }

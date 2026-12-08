@@ -64,7 +64,10 @@ def validate_policy(data, fields, policy):
     versions = policy.get('required_versions')
     if not isinstance(versions, list) or not versions or len(set(versions)) != len(versions):
         raise ValueError('release-policy.json must list distinct required_versions')
-    if fields['Package'] != policy['required_package'] or fields['Version'] not in versions:
+    identities = policy.get('required_packages_by_version')
+    if not isinstance(identities, dict) or set(identities) != set(versions):
+        raise ValueError('Policy must map every version to exactly one package ID')
+    if fields['Version'] not in versions or fields['Package'] != identities.get(fields['Version']):
         raise ValueError('Unexpected package/version in debs/: use required_versions in release-policy.json')
     members = ar_members(data)
     payloads = [v for k, v in members.items() if k.startswith('data.tar.') or k == 'data.tar']
