@@ -17,7 +17,7 @@ SHA512: 4ef8b348d502f0b2d34b364e3beea9381326af6c1553c61d8524dd9fe67d045e5b6ad2cb
 
 Package: offbcarplay
 Name: OFFBCarPlay
-Version: 1.1+offb1
+Version: 1.1.1+offb1
 Architecture: iphoneos-arm64e
 Description: Đa nhiệm chia màn hình CarPlay, Phone UI mượt, HUD tốc độ 1.3 và âm thanh thông minh trên xe.
 Maintainer: OFFBCarPlay
@@ -27,11 +27,11 @@ Depends: mobilesubstrate (>= 0.9.5000) | ellekit, firmware (>= 15.0), uikittools
 Conflicts: com.cardashlite.tweak, com.pavunato.carsurf, com.leftyfl1p.carbridge13, com.leftyfl1p.carbridge, com.duodash.tweak, com.sensetechlab.duodash, com.sensetechlab.duodash.rescuer, com.omnicar.core, com.omnicar.splitscreen, vn.cloud247.carplay-rebuild.m1
 Priority: optional
 Replaces: vn.cloud247.carplay-rebuild.m1
-Provides: vn.cloud247.carplay-rebuild.m1 (= 1.1+offb1)
+Provides: vn.cloud247.carplay-rebuild.m1 (= 1.1.1+offb1)
 Icon: https://offb-carplay.github.io/CydiaIcon.png
-Filename: debs/OFFB-CarPlay_1.1+offb1_Trial15_RootHide_TEST.deb
-Size: 4997048
-MD5sum: c76d88c56a1a8488db04ad01163b4fcb
-SHA256: 7236238bc5d3cae493e0c6d31cc1978136f64438f99d3317f99ab1b34639038e
-SHA512: 1a7f6f21052c98a998f69d5abd4229bdb8b099c944c13057e790c25e9f74e109215beb13f10af8f19e898d35e01c06940f0d9daa7d09c688b7152e000a202b7b
+Filename: debs/OFFB-CarPlay_1.1.1+offb1_Trial15_RootHide_TEST.deb
+Size: 5029304
+MD5sum: 76b2e39451886bcf6cd73b0fc69edd0b
+SHA256: acb70c292ec96b334878ed5445712c79bb826b96473103b45b5b34e2dee8addf
+SHA512: 276fe931c00fce4e6d051db6184b60ca4b929a0f0ef490eda03e99da49669ecf83bd35784637c76f0df187a3acb28a86dc1d6a67811f69fd734b59f94fa5fc4c
 
