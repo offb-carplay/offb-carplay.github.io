@@ -7,10 +7,30 @@
   ],
   "required_versions": [
     "1.0.4.3+offb1",
-    "1.1.1+offb1"
+    "1.1.1+offb2~maps1"
   ],
   "required_packages_by_version": {
     "1.0.4.3+offb1": "vn.cloud247.carplay-rebuild.m1",
-    "1.1.1+offb1": "offbcarplay"
-  }
+    "1.1.1+offb2~maps1": "offbcarplay"
+  },
+  "required_artifacts": [
+    {
+      "Package": "vn.cloud247.carplay-rebuild.m1",
+      "Version": "1.0.4.3+offb1",
+      "Architecture": "iphoneos-arm64e",
+      "SHA256": "fa2a1ccec1427a082e11c7064aaf45dcbf916062a906624646a3645a05fbc514"
+    },
+    {
+      "Package": "offbcarplay",
+      "Version": "1.1.1+offb2~maps1",
+      "Architecture": "iphoneos-arm64e",
+      "SHA256": "b67141b83ba21db5dc2a8f77b1863ba2cfbb44e3c28a5e9f8b116475c8674991"
+    },
+    {
+      "Package": "offbcarplay",
+      "Version": "1.1.1+offb2~maps1",
+      "Architecture": "iphoneos-arm64",
+      "SHA256": "23b002afd3ecf863b6fc681947a019c96e86d01183920086a703249aaa7b91f6"
+    }
+  ]
 }

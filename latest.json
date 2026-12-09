@@ -2,5 +2,6 @@
   "package": "offbcarplay",
   "version": "1.1.1",
   "build": 274,
-  "notes": "OFFBCarPlay 1.1.1+offb1: Ultra/HUD mới của bản 1.1.1, logo và hỗ trợ OFFB, chẩn đoán qua Zalo 0945070632; giữ luồng license OFFB và trial 15 ngày. DEB mới cần thử trên máy; bản dự phòng 1.0.4.3+offb1 giữ nguyên."
+  "notes": "OFFBCarPlay 1.1.1+offb2~maps1: sửa chuyển lệnh dẫn đường bằng giọng nói sang Google Maps, thêm trạng thái Maps trong chẩn đoán. Giữ license OFFB, dùng thử 15 ngày và Zalo / Log. Người dùng báo thử thành công; chưa có xác nhận riêng cho Dopamine rootless. Giữ 1.0.4.3+offb1 RootHide dự phòng.",
+  "package_version": "1.1.1+offb2~maps1"
 }

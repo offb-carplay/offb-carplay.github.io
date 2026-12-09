@@ -69,6 +69,10 @@ def validate_policy(data, fields, policy):
         raise ValueError('Policy must map every version to exactly one package ID')
     if fields['Version'] not in versions or fields['Package'] != identities.get(fields['Version']):
         raise ValueError('Unexpected package/version in debs/: use required_versions in release-policy.json')
+    variants = policy.get('required_artifacts', [])
+    matching = [v for v in variants if all(fields[k] == v[k] for k in ('Package','Version','Architecture'))]
+    if len(matching) != 1 or hashlib.sha256(data).hexdigest() != matching[0]['SHA256']:
+        raise ValueError('Unexpected architecture or DEB hash: use the exact published artifacts')
     members = ar_members(data)
     payloads = [v for k, v in members.items() if k.startswith('data.tar.') or k == 'data.tar']
     if len(payloads) != 1:
@@ -76,6 +80,9 @@ def validate_policy(data, fields, policy):
     forbidden = set(policy['forbidden_payload_filenames'])
     with tarfile.open(fileobj=io.BytesIO(payloads[0]), mode='r:*') as archive:
         for entry in archive.getmembers():
+            path = entry.name.removeprefix('./').rstrip('/')
+            if fields['Architecture'] == 'iphoneos-arm64' and entry.isfile() and not path.startswith('var/jb/'):
+                raise ValueError('Rootless payload must install under var/jb: ' + path)
             if entry.name.rstrip('/').split('/')[-1] in forbidden:
                 raise ValueError('Known failing branding module is present: ' + entry.name)
 
@@ -111,6 +118,10 @@ def build(root):
         actual = {row['Version'] for row in reports}
         if actual != expected:
             raise ValueError('Missing required DEB versions: ' + ', '.join(sorted(expected - actual)))
+    if policy:
+        required = {tuple(v[k] for k in ('Package','Version','Architecture')) for v in policy['required_artifacts']}
+        if identities != required or len(required) != len(policy['required_artifacts']):
+            raise ValueError('Missing or duplicated architecture variant')
     packages = ''.join(entries).encode('utf-8')
     indexes = {'Packages': packages, 'Packages.gz': gzip.compress(packages, mtime=0), 'Packages.bz2': bz2.compress(packages)}
     for filename, content in indexes.items():
