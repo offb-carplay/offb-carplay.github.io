@@ -2,6 +2,6 @@
   "package": "offbcarplay",
   "version": "1.1.1",
   "build": 274,
-  "notes": "OFFBCarPlay 1.1.1+offb2~maps1: sửa chuyển lệnh dẫn đường bằng giọng nói sang Google Maps, thêm trạng thái Maps trong chẩn đoán. Giữ license OFFB, dùng thử 15 ngày và Zalo / Log. Người dùng báo thử thành công; chưa có xác nhận riêng cho Dopamine rootless. Giữ 1.0.4.3+offb1 RootHide dự phòng.",
+  "notes": "OFFBCarPlay 1.1.1+offb2~maps1: sửa chuyển lệnh dẫn đường bằng giọng nói sang Google Maps, thêm trạng thái Maps trong chẩn đoán. Giữ license OFFB, dùng thử 15 ngày và Zalo / Log. Người dùng báo thử thành công; chưa có xác nhận riêng cho Dopamine rootless. Nguồn hiện chỉ phân phối hai biến thể RootHide và Dopamine rootless của bản này.",
   "package_version": "1.1.1+offb2~maps1"
 }
