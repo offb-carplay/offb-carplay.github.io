@@ -6,20 +6,15 @@
     "CPR00OFFBLicenseRoute.plist"
   ],
   "required_versions": [
-    "1.0.4.3+offb1",
+
     "1.1.1+offb2~maps1"
   ],
   "required_packages_by_version": {
-    "1.0.4.3+offb1": "vn.cloud247.carplay-rebuild.m1",
+ 
     "1.1.1+offb2~maps1": "offbcarplay"
   },
   "required_artifacts": [
-    {
-      "Package": "vn.cloud247.carplay-rebuild.m1",
-      "Version": "1.0.4.3+offb1",
-      "Architecture": "iphoneos-arm64e",
-      "SHA256": "fa2a1ccec1427a082e11c7064aaf45dcbf916062a906624646a3645a05fbc514"
-    },
+    
     {
       "Package": "offbcarplay",
       "Version": "1.1.1+offb2~maps1",
